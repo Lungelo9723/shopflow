@@ -1,0 +1,4 @@
+# Profile for production (AWS). Switched on with SPRING_PROFILES_ACTIVE=prod.
+# Database values come from environment variables (AWS Secrets Manager).
+# Dev conveniences (debug and SQL logging) are not loaded here.
+# Spring Boot's defaults are already production-safe; settings are added in Phases 5 and 7.

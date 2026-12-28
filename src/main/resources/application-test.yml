@@ -1,0 +1,4 @@
+# Profile for automated tests. Switched on with @ActiveProfiles("test").
+# The database comes from Testcontainers (a throwaway MySQL in Docker),
+# which gives Spring its connection details, so none are set here.
+# Add settings here that only tests need.
